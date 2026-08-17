@@ -1,12 +1,12 @@
 # pylint: disable=line-too-long
 """
-    sphinxcontrib.stuffcounter
-    ~~~~~~~~~~~~~~~~~~~~~~~~~~
+sphinxcontrib.stuffcounter
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    A sphinx extension to count stuff.
+A sphinx extension to count stuff.
 
-    :copyright: Copyright 2018 by Louis Paternault <spalax@gresille.org>
-    :license: Public domain, WTFPL, GNU GPLv2+, GNU AGPL, GNU LGPLv3+, 2-clause BSD, 3-clause BSD, Apache2, MIT, MPL, at your own choice. See https://framagit.org/spalax/sphinxcontrib-stuffcounter/blob/main/LICENSE.md for more information.
+:copyright: Copyright 2018 by Louis Paternault <spalax@gresille.org>
+:license: Public domain, WTFPL, GNU GPLv2+, GNU AGPL, GNU LGPLv3+, 2-clause BSD, 3-clause BSD, Apache2, MIT, MPL, at your own choice. See https://framagit.org/spalax/sphinxcontrib-stuffcounter/blob/main/LICENSE.md for more information.
 """
 
 from docutils import nodes
